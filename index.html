@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+
+    <style>
+        *{
+            padding:0;
+            margin:0;
+            box-sizing:border-box;
+        }
+        html{
+            scroll-behavior: smooth;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f8f5f2;
+            color:#333;
+        }
+        .header{
+            position:fixed;
+            top:0;
+            width:100%;
+            
+        }
+        .logo{
+            position:absolute;
+            top:35px;
+            left:30px;
+            color:#8b5e5e;
+            font-size: 30px;
+        }
+        .menu{
+            position:absolute;
+            top:35px;
+            right:30px;
+        }
+        .menu a{
+            color:#8b5e5e;
+            font-size: 20px;
+            text-decoration: none;
+            margin-left: 10px;
+            font-weight: bold;
+
+        }
+        .menu a:hover{
+            color:#333;
+        }
+        .hero{
+            min-height: 100vh;
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+            padding:120px 10% 60px;
+            background-color: #eee4df;
+
+        }
+        .hero-content{
+           max-width:550px;
+        }
+        .intro{
+            font-size:20px;
+            color:#8b5e5e;
+        }
+        .hero h1{
+            font-size: 60px;
+            margin:10px 0;
+        }
+        .hero h2{
+            font-size: 28px;
+            margin-bottom: 20px;
+            color:#8b5e5e;
+        }
+        .hero p{
+            line-height: 1.7;
+        }
+        .profile-placeholder{
+            width:300px;
+            height:300px;
+            border-radius:50%;
+            background-color:#d4bdb5;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            border: 8px solid white;
+        }
+        .profile-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+        .section{
+            padding:100px 10%;
+        }
+       .section-title{
+        text-align: center;
+        font-size:35px;
+        margin-bottom:50px;
+        color:#8b5e5e;
+
+       }
+       .about-content{
+        max-width:800px;
+        margin: auto;
+        text-align: center;
+        line-height: 1.8;
+        font-size:18px;
+       }
+       .about-content p{
+        margin-bottom: 20px;
+       }
+       .skills-section{
+        background-color: #eee4df;
+       }
+       .skills-container{
+        display:grid;
+        grid-template-columns:repeat(4,1fr);
+        gap:25px;
+       }
+       .skill-card{
+        background-color: white;
+        padding:30px;
+        text-align: center;
+        border-radius:12px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        transition:0.3s;
+      }
+      .skill-card:hover{
+        transform:translateY(-8px);
+      }
+      .skill-card h3{
+        color:#8b5e5e;
+        margin-bottom:10px;
+      }
+      .Project-container{
+        display:grid;
+        grid-template-columns:repeat(2,1fr);
+        gap:30px;
+        max-width: 1000px;
+        margin:auto;
+
+      }
+      .project-card{
+        padding:10px;
+        background-color: white;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        
+    }
+    .project-card h3{
+        color:#8b5e5e;
+        font-size:20px ;
+        margin-bottom: 10px;
+    }
+    .project-card p{
+        line-height: 1.7;
+        margin-bottom:20px;
+    }
+    .project-btn{
+        display:inline-block;
+        padding:10px 20px;
+        background-color: #8b5e5e;
+        color:white;
+        text-decoration: none;
+        border-radius: 20px;
+    }
+    .project-btn:hover{
+        background-color: #6f4848;
+    }
+    .contact-section{
+        background-color:#eee4df;
+    }
+    .contact-box{
+        max-width: 600px;
+        margin:auto;
+        background-color: white;
+        padding: 35px;
+        border-radius:15px;
+        text-align: center;
+        line-height: 2;
+    }
+    .social-links{
+        margin-top:20px;
+    }
+    .social-links a{
+        text-decoration: none;
+        color:#8b5e5e;
+        font-weight: bold;
+        margin:0 10px;
+    }
+    footer{
+        text-align: center;
+        font-size: 20px;
+        color:#6f4848;
+        padding:20px;
+        background-color: #8b5e5e;
+        color:white;
+    }
+   
+
+    </style>
+
+</head>
+<body>
+    
+    <header class="header">
+        <h2 class="logo">
+            Portfolio
+        </h2>
+
+        <nav class="menu">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Skills</a>
+            <a href="#">Projects</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="intro">
+                Hello, I'm 
+            </p>
+            <h1>Syeda Nishat Fatima</h1>
+            <h2>Computer Science Student</h2>
+            <p>Passionate about Web Development, Programming and creating useful and beautiful websites.</p>
+        </div>
+
+        <div  class="profile">
+            <div class="profile-placeholder">
+                <img src="photo.jpg" alt="profile">
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <p>I am a computer science student and i am interested in web development and software  development. I really enjoy learning new technologies and building real world projects. </p>
+            <p> I always look to learn grow and turn ideas to functional websites.
+
+            </p>
+        </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+        <h2 class="section-title">
+            Skills
+        </h2>
+        <div class="skills-content">
+
+            <div class="skills-container">
+                <div class="skill-card">
+                    <h3>HTML</h3>
+                    <p>Web Structure</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>CSS</h3>
+                    <p>Web Styling</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Python</h3>
+                    <p>Programming</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Java</h3>
+                    <p>Object Oriented Programming</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="projects">
+        <h2 class="section-title">
+            My Projects
+        </h2>
+        <div class="Project-container">
+            <div class="project-card">
+                <h3>Portfolio</h3>
+                <p>A portfolio website showcasing my skills, Projects and achievements.</p>
+                <a href="https://github.com/syedanishatfatima4-art/Portfolio"class="project-btn" target="_blank">Github</a>
+            </div>
+
+            <div class="project-card">
+                <h3>Landing Page</h3>
+                <p>A modern Flower shop Landing Page.</p>
+                <a href="https://github.com/syedanishatfatima4-art/Flower-Shop-Landing-Page" class="project-btn" target="_blank">Github</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="contact-box">
+            <p>
+                <strong>Name:</strong>
+                Syeda Nishat Fatima
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                syedanishatfatima4@gmail.com
+            </p>
+            <div class="social-links">
+                <a href="https://linkedin.com/in/syeda-nishat-fatima-1b75123b6" class="btn">LinkedIn</a>
+                <a href="https://github.com/syedanishatfatima4-art" class="btn">Github</a>
+                
+             </div>
+
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>©2026 Syeda Nishat Fatima. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
